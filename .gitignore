@@ -1,0 +1,42 @@
+# Android / Gradle
+*.iml
+.gradle/
+build/
+**/build/
+captures/
+.local/
+.externalNativeBuild/
+.cxx/
+lint/generated/
+lint/intermediates/
+lint/tmp/
+gen-external-apklibs/
+
+# Android Studio
+.idea/
+*.ipr
+*.iws
+out/
+navigation.json
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Keystores
+*.jks
+*.keystore
+*.keystore.properties
+
+# User-specific
+local.properties
+*.log
+
+# Kotlin/Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Misc
+.gradle/
